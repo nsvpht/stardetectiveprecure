@@ -149,17 +149,19 @@ a.fi{display:block;color:inherit;text-decoration:none}.lk .nm::after{content:" �
   #hero .hv{background:linear-gradient(transparent 62%,#1a1f6a55)}
 }
 
-/* 종영 카운트다운 (레트로 LED) */
-.cd{position:relative;overflow:hidden;max-width:min(92vw,460px);margin:0 auto 34px;padding:12px 14px 14px;border-radius:14px;background:#2a1747;border:3px solid #8f6ad8;box-shadow:0 0 0 3px #fff6fb,0 0 0 6px #8f6ad8,0 10px 24px #4a3a6b44}
-.cd::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,#00000030 2px 3px)}
-.cdh{margin-bottom:8px;font:700 calc(18px*1.5)/1 var(--jua);letter-spacing:.12em;color:#b9a2ec}
-.cdb{display:flex;justify-content:center;align-items:flex-start;gap:clamp(4px,1.8vw,10px)}
+/* 종영 카운트다운 (1999 반투명 휴대 게임기) */
+.cd{position:relative;max-width:min(92vw,470px);margin:26px auto 36px;padding:14px 18px 50px;border-radius:40px 40px 72px 72px;border:2px solid #7b52c4;background:linear-gradient(160deg,#d9c4ffee,#a981ea 45%,#8a5fd6);box-shadow:inset 0 4px 10px #ffffffcc,inset 0 -10px 22px #4d2a8f88,inset 0 0 0 6px #ffffff2e,0 12px 26px #4a3a6b55}
+.cd::before{content:"";position:absolute;left:50%;top:-20px;width:26px;height:26px;transform:translateX(-50%);border:4px solid #b9bcc9;border-radius:50%;box-shadow:inset 0 0 0 1px #fff,0 1px 3px #0005;z-index:-1}
+.cd::after{content:"";position:absolute;left:50%;bottom:12px;width:150px;height:28px;transform:translateX(-50%);background:radial-gradient(circle at 14px 14px,#fff 0 3px,#ff8fc2 5px 12px,#a8356f 13px,transparent 14px),radial-gradient(circle at 75px 14px,#fff 0 3px,#ffe27a 5px 12px,#a8801f 13px,transparent 14px),radial-gradient(circle at 136px 14px,#fff 0 3px,#8fe0ee 5px 12px,#2b7f93 13px,transparent 14px)}
+.cdh{margin-bottom:8px;font:700 calc(18px*1.5)/1 var(--jua);letter-spacing:.14em;color:#fff;text-shadow:0 2px 0 #5b3d99}
+.cdb{display:flex;justify-content:center;align-items:flex-start;gap:clamp(2px,1.2vw,8px);padding:14px 10px 8px;border:8px solid #3b2866;border-radius:18px;background:repeating-linear-gradient(90deg,transparent 0 3px,#3d4a2e12 3px 4px),repeating-linear-gradient(transparent 0 3px,#3d4a2e12 3px 4px),linear-gradient(170deg,#d3dfbd,#b4c49c);box-shadow:inset 0 4px 10px #27331f66,0 2px 0 #ffffff99}
 .cu{flex:1;max-width:96px}
-.cn{display:block;padding:4px 0 2px;border:2px solid #5b3d99;border-radius:8px;background:#170b2b;font:400 clamp(44px,13vw,68px)/1 'VT323','Courier New',monospace;color:#ff8fc2;text-shadow:0 0 6px #ff8fc2aa,0 0 16px #ff5fa288}
-.cl{display:block;margin-top:4px;font:700 calc(15px*1.5) var(--jua);color:#cdbfe8}
-.cdc{padding-top:4px;font:400 clamp(44px,13vw,68px)/1 'VT323','Courier New',monospace;color:#ff8fc2;text-shadow:0 0 8px #ff8fc2aa;animation:cdbl 1s steps(1) infinite}
+.cn{display:block;position:relative;font:400 clamp(46px,14vw,74px)/1 'VT323','Courier New',monospace;color:#27331f;text-shadow:2px 2px 0 #27331f2e}
+.cn::before{content:"88";position:absolute;inset:0;color:#27331f17;text-shadow:none}
+.cl{display:block;font:700 calc(15px*1.5) var(--jua);color:#3f4d31}
+.cdc{font:400 clamp(40px,11vw,66px)/1.1 'VT323','Courier New',monospace;color:#27331f;animation:cdbl 1s steps(1) infinite}
 @keyframes cdbl{50%{opacity:.15}}
-.cdt{padding:6px 0;font:700 calc(26px*1.5)/1.3 var(--jua);color:#ff8fc2;text-shadow:0 0 8px #ff8fc2aa,0 0 20px #ff5fa288;word-break:keep-all}
+.cdt{padding:14px 10px;border:8px solid #3b2866;border-radius:18px;background:linear-gradient(170deg,#d3dfbd,#b4c49c);font:700 calc(26px*1.5)/1.3 var(--jua);color:#27331f;word-break:keep-all}
 @media (prefers-reduced-motion:reduce){.cdc{animation:none}}
 
 .sbs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
@@ -297,7 +299,7 @@ body.f-shadow .scard{background:#2b2635f2;box-shadow:0 8px 24px #0006}
 
 <section id="cards" class="view">
   <h2>큐엇토 탐정 사무소</h2>
-  <div class="cd" id="cd" role="timer"><div class="cdh">◀ 종영까지 ▶</div><div class="cdb" id="cdb"></div></div>
+  <div class="cd" id="cd" role="timer"><div class="cdh">종영까지</div><div class="cdb" id="cdb"></div></div>
   <p class="hint">각 캐릭터를 클릭해주세요!<br>PC로 보는 게 더 편해요!</p>
   <div id="grid"></div>
   <button class="frbtn" id="fr" aria-expanded="false" aria-controls="frw">큐엇토 탐정 사무소의 친구들 <span id="fra">▾</span></button>
@@ -498,7 +500,7 @@ $('#fpp').onclick=e=>{const w=$('#fpp .icw');if(!w)return;
 if(e.target.closest('.ic')){const bb=$('#fpp .bb');bb.classList.remove('go');void bb.offsetWidth;bb.classList.add('go');spk(w);return}
 const b=e.target.closest('.bub:not(.rk)');if(b){spk(w);b.classList.remove('hit');void b.offsetWidth;b.classList.add('hit');if(b.classList.contains('sec')){const sp=b.querySelector('span'),o=sp.textContent;sp.textContent='쉿 ♪';setTimeout(()=>sp.textContent=o,900)}}};
 // 종영 카운트다운 (종영 시각은 END만 바꾸면 됨)
-(function(){const END=new Date('2027-01-24T09:00:00+09:00').getTime(),box=$('#cd'),el=$('#cdb'),p=n=>String(n).padStart(2,'0');
+(function(){const END=new Date('2027-01-31T09:00:00+09:00').getTime(),box=$('#cd'),el=$('#cdb'),p=n=>String(n).padStart(2,'0');
 function tick(){const s=Math.floor((END-Date.now())/1000);
 if(s<=0){clearInterval(h);box.innerHTML='<div class="cdt">명탐정 프리큐어를<br>사랑해줘서 고마워!</div>';return}
 const u=[[Math.floor(s/86400),'일'],[Math.floor(s%86400/3600),'시간'],[Math.floor(s%3600/60),'분'],[s%60,'초']];
